@@ -1,7 +1,7 @@
 <h1 align="center">Aylin Baki</h1>
 <h3 align="center">Software Engineer</h3>
 
-<h5 align="center">Software Engineering graduate focused on building testable backend architectures and AI-integrated smart systems.</h5>
+<h5 align="center">Software Engineering graduate researching Artificial Intelligence, Computer Vision, and interactive systems in Unity. Experienced in building testable backend architectures and AI integrated applications</h5>
 <h5 align="center">TOPIK certificate is in the Aylinbaki repo </h5>
 
 
